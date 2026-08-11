@@ -1,0 +1,4 @@
+interface:
+  display_name: "CUMCM Repro Audit"
+  short_description: "Audit modeling project reproducibility"
+  default_prompt: "Use $cumcm-repro to audit this mathematical modeling project and generate reproducibility evidence."
